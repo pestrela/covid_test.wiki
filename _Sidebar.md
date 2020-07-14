@@ -1,3 +1,3 @@
 direct link to 
-* [traktor]
-* [rekordbox]
+* [traktor](traktor)
+* [rekordbox](rekordbox)

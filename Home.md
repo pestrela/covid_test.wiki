@@ -1,14 +1,12 @@
 teste 
 
-## post1
+## rekordbox
 
-post1 info
 
-## post2
+RB posts go [here](rekordbox)
 
-post2 info
 
-## post3
+## traktor
 
-post3 info
+traktor posts go [here](traktor)
 
